@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2b1d18">
+  <meta name="description" content="NOIR & BEAN — exceptional coffee, handcrafted desserts, and beautiful moments in Vijayawada.">
+  <title>NOIR & BEAN — Your Daily Ritual, Perfected</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="Noir and Bean home">NOIR <span>&</span> BEAN<small>ARTISAN CAFÉ · EST. 2018</small></a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a><a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#specials">Specials</a><a href="#reviews">Reviews</a><a href="#visit">Visit Us</a>
+        <a class="button button-small button-outline nav-reserve" href="mailto:hello@noirandbean.com?subject=Table%20reservation%20enquiry">Reserve a Table <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=2400&q=85" alt="Warm, sunlit artisan café interior with a welcoming counter" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content shell">
+        <p class="eyebrow hero-eyebrow"><span></span> A LITTLE MORE SLOW, A LITTLE MORE SOUL</p>
+        <h1 id="hero-title">Your Daily Ritual,<br><em>Perfected.</em></h1>
+        <p class="hero-copy">Where exceptional coffee meets beautiful moments.<br class="desktop-break"> Discover the art of slowing down.</p>
+        <div class="hero-actions"><a class="button button-light" href="#menu">Explore Our Menu <span aria-hidden="true">↗</span></a><a class="text-link light-link" href="#story">Discover Our Story <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <div class="hero-note" aria-hidden="true">GOOD COFFEE. SLOW MOMENTS.</div>
+      <a class="hero-scroll" href="#story" aria-label="Scroll to our story"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="intro section-pad" id="story" aria-labelledby="story-title">
+      <div class="shell story-grid">
+        <div class="story-visual" data-reveal>
+          <div class="story-main-image image-frame"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1100&q=82" alt="Barista carefully preparing a freshly brewed coffee" loading="lazy"></div>
+          <div class="story-detail-image image-frame"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=80" alt="Fresh coffee being poured into a ceramic cup" loading="lazy"></div>
+          <span class="round-stamp" aria-label="Thoughtfully made, always">THOUGHTFULLY<br>MADE · ALWAYS</span>
+        </div>
+        <div class="story-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-line"></span> OUR LITTLE CORNER OF THE WORLD</p>
+          <h2 id="story-title">More Than<br>Just <em>Coffee.</em></h2>
+          <p class="lead">At Noir & Bean, every cup tells a story. From carefully selected coffee beans to handcrafted creations, we bring together flavour, craftsmanship and atmosphere.</p>
+          <p class="body-copy">We believe the best things happen when you take your time. So we make room for the first sip, the long conversation, and the little moments that turn an ordinary day into something lovely.</p>
+          <a class="text-link dark-link" href="#visit">A little more about us <span aria-hidden="true">↗</span></a>
+          <div class="story-signoff"><span class="signoff-rule"></span><span>Made with care, served with heart.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu" aria-labelledby="menu-title">
+      <div class="shell">
+        <div class="section-heading menu-heading" data-reveal>
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> A MENU FOR EVERY MOOD</p><h2 id="menu-title">Crafted to Be <em>Savoured.</em></h2></div>
+          <p class="heading-aside">Good things take time.<br>Our menu is proof.</p>
+        </div>
+        <div class="menu-controls" role="group" aria-label="Filter menu by category" data-reveal>
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All the good things</button>
+          <button class="filter-button" type="button" data-filter="coffee" aria-pressed="false">Signature coffee</button>
+          <button class="filter-button" type="button" data-filter="cold" aria-pressed="false">Cold beverages</button>
+          <button class="filter-button" type="button" data-filter="bakery" aria-pressed="false">Freshly baked</button>
+          <button class="filter-button" type="button" data-filter="dessert" aria-pressed="false">Desserts</button>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card" data-category="coffee" data-reveal>
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=80" alt="Cappuccino with delicate latte art" loading="lazy"><span class="photo-tag">SIGNATURE COFFEE</span></div>
+            <div class="menu-card-body"><div class="menu-card-top"><h3>Classic Cappuccino</h3><span class="price">₹149</span></div><p>Velvety steamed milk, a double espresso, and a little cloud of foam.</p></div>
+          </article>
+          <article class="menu-card" data-category="coffee" data-reveal>
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80" alt="Creamy iced latte served in a glass" loading="lazy"><span class="photo-tag">SIGNATURE COFFEE</span></div>
+            <div class="menu-card-body"><div class="menu-card-top"><h3>Spanish Latte</h3><span class="price">₹189</span></div><p>Rich espresso softened with silky milk and a touch of sweet condensed milk.</p></div>
+          </article>
+          <article class="menu-card" data-category="coffee" data-reveal>
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80" alt="Espresso-based coffee in a ceramic cup" loading="lazy"><span class="photo-tag">SIGNATURE COFFEE</span></div>
+            <div class="menu-card-body"><div class="menu-card-top"><h3>Caramel Macchiato</h3><span class="price">₹199</span></div><p>Espresso, steamed milk, and a graceful drizzle of buttery caramel.</p></div>
+          </article>
+          <article class="menu-card" data-category="coffee" data-reveal>
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80" alt="Freshly poured black coffee in a white cup" loading="lazy"><span class="photo-tag">SIGNATURE COFFEE</span></div>
+            <div class="menu-card-body"><div class="menu-card-top"><h3>Classic Americano</h3><span class="price">₹129</span></div><p>Bold, beautifully simple espresso opened up with hot water.</p></div>
+          </article>
+          <article class="menu-card" data-category="cold" data-reveal>
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80" alt="Chilled coffee drink topped with creamy foam" loading="lazy"><span class="photo-tag">COLD BEVERAGE</span></div>
+            <div class="menu-card-body"><div class="menu-card-top"><h3>Iced Vanilla Latte</h3><span class="price">₹179</span></div><p>Chilled espresso, fresh milk, and a whisper of real vanilla.</p></div>
+          </article>
+          <article class="menu-card" data-category="cold" data-reveal>
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=900&q=80" alt="Cold brew coffee poured over ice" loading="lazy"><span class="photo-tag">COLD BEVERAGE</span></div>
+            <div class="menu-card-body"><div class="menu-card-top"><h3>Cold Brew</h3><span class="price">₹169</span></div><p>Slow-steeped for 18 hours: smooth, mellow, and made for lingering.</p></div>
+          </article>
+          <article class="menu-card" data-category="cold" data-reveal>
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=900&q=80" alt="Chocolate mocha frappe finished with cream" loading="lazy"><span class="photo-tag">COLD BEVERAGE</span></div>
+            <div class="menu-card-body"><div class="menu-card-top"><h3>Mocha Frappe</h3><span class="price">₹199</span></div><p>Espresso and dark chocolate blended into a frosty afternoon treat.</p></div>
+          </article>
+          <article class="menu-card" data-category="bakery" data-reveal>
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80" alt="Golden, flaky butter croissants fresh from the oven" loading="lazy"><span class="photo-tag">FRESHLY BAKED</span></div>
+            <div class="menu-card-body"><div class="menu-card-top"><h3>Butter Croissant</h3><span class="price">₹129</span></div><p>Flaky, golden layers folded with generous cultured butter.</p></div>
+          </article>
+          <article class="menu-card" data-category="dessert" data-reveal>
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80" alt="Decadent chocolate brownie served with a dusting of cocoa" loading="lazy"><span class="photo-tag">DESSERT</span></div>
+            <div class="menu-card-body"><div class="menu-card-top"><h3>Chocolate Brownie</h3><span class="price">₹149</span></div><p>Deeply chocolatey, crisp at the edges, and gloriously fudgy within.</p></div>
+          </article>
+          <article class="menu-card" data-category="dessert" data-reveal>
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80" alt="Slice of blueberry cheesecake topped with fresh berries" loading="lazy"><span class="photo-tag">DESSERT</span></div>
+            <div class="menu-card-body"><div class="menu-card-top"><h3>Blueberry Cheesecake</h3><span class="price">₹199</span></div><p>Silky cream cheese, a buttery crumb, and bright berry compote.</p></div>
+          </article>
+        </div>
+        <p class="menu-footnote">A note from our kitchen: availability may vary with the season.</p>
+      </div>
+    </section>
+
+    <section class="specials-section section-pad" id="specials" aria-labelledby="specials-title">
+      <div class="shell">
+        <div class="section-heading specials-heading" data-reveal><div><p class="eyebrow light-eyebrow"><span class="eyebrow-line"></span> MADE HERE, LOVED HERE</p><h2 id="specials-title">The House <em>Favourites.</em></h2></div><p class="heading-aside">A few things we make<br>just a little differently.</p></div>
+        <div class="specials-grid">
+          <article class="special-card special-card-tall" data-reveal><div class="special-photo"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1100&q=85" alt="House signature latte with a silky crema" loading="lazy"><span class="favourite-label">A GUEST FAVOURITE</span></div><div class="special-meta"><div><p class="eyebrow light-eyebrow">01 — THE POUR</p><h3>Noir Signature Latte</h3><p>Our slow-pulled espresso, oat-kissed milk, and a hint of house vanilla.</p></div><span class="price">₹219</span></div></article>
+          <article class="special-card" data-reveal><div class="special-photo"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1000&q=82" alt="Rich Belgian chocolate brownie with a soft centre" loading="lazy"><span class="favourite-label">A GUEST FAVOURITE</span></div><div class="special-meta"><div><p class="eyebrow light-eyebrow">02 — THE BITE</p><h3>Belgian Chocolate Brownie</h3><p>Dark Belgian chocolate, a crackly top, and a tender middle.</p></div><span class="price">₹179</span></div></article>
+          <article class="special-card" data-reveal><div class="special-photo"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=1000&q=82" alt="Golden caramel frappe with creamy topping" loading="lazy"><span class="favourite-label">A GUEST FAVOURITE</span></div><div class="special-meta"><div><p class="eyebrow light-eyebrow">03 — THE LITTLE LUXURY</p><h3>Golden Caramel Frappe</h3><p>Cold-blended coffee, salted caramel, and a soft cloud of cream.</p></div><span class="price">₹229</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section section-pad" id="reviews" aria-labelledby="reviews-title">
+      <div class="shell">
+        <div class="reviews-heading" data-reveal><p class="eyebrow"><span class="eyebrow-line"></span> KIND WORDS, KEPT CLOSE</p><h2 id="reviews-title">Words from <em>Our Guests.</em></h2><p>Our favourite part of every day is seeing you walk through the door.</p></div>
+        <div class="reviews-grid">
+          <article class="review-card" data-reveal><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The coffee, atmosphere and service are absolutely wonderful.”</blockquote><div class="review-author"><span class="author-mark">A</span><div><strong>Ananya R.</strong><small>One of our regulars</small></div></div></article>
+          <article class="review-card review-card-featured" data-reveal><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“A beautiful little escape from the busy day. The desserts are incredible.”</blockquote><div class="review-author"><span class="author-mark">K</span><div><strong>Karthik M.</strong><small>Stopped in for something sweet</small></div></div></article>
+          <article class="review-card" data-reveal><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“One of the best coffee experiences I've had. Definitely coming back.”</blockquote><div class="review-author"><span class="author-mark">S</span><div><strong>Sneha P.</strong><small>Found her new favourite spot</small></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="hours-section" aria-labelledby="hours-title">
+      <div class="hours-image"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1400&q=85" alt="Cosy café table set for a relaxed coffee break" loading="lazy"></div>
+      <div class="hours-panel" data-reveal><p class="eyebrow"><span class="eyebrow-line"></span> THERE'S ALWAYS ROOM FOR ONE MORE</p><h2 id="hours-title">Come By,<br>Stay <em>Awhile.</em></h2><p class="hours-intro">Come as you are. Stay for another cup.</p><dl class="hours-list"><div><dt>Monday – Friday</dt><dd>8:00 AM – 10:00 PM</dd></div><div><dt>Saturday</dt><dd>9:00 AM – 11:00 PM</dd></div><div><dt>Sunday</dt><dd>9:00 AM – 10:00 PM</dd></div></dl><a class="text-link dark-link" href="#visit">Plan your visit <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="visit-section section-pad" id="visit" aria-labelledby="visit-title">
+      <div class="shell visit-grid">
+        <div class="visit-copy" data-reveal><p class="eyebrow"><span class="eyebrow-line"></span> YOUR TABLE IS WAITING</p><h2 id="visit-title">Find Your Way<br><em>to Us.</em></h2><p class="visit-intro">A familiar face, a fresh cup, a seat by the window. We’ll save you a place.</p>
+          <div class="contact-list"><div><span class="contact-icon" aria-hidden="true">⌖</span><div><small>FIND US</small><p>MG Road, Vijayawada,<br>Andhra Pradesh, India</p></div></div><div><span class="contact-icon" aria-hidden="true">↗</span><div><small>GIVE US A RING</small><a href="tel:+919876543210">+91 98765 43210</a></div></div><div><span class="contact-icon" aria-hidden="true">✉</span><div><small>DROP US A NOTE</small><a href="mailto:hello@noirandbean.com">hello@noirandbean.com</a></div></div></div>
+          <p class="sample-note">Address and contact details are sample information.</p>
+          <a class="button button-dark" href="https://www.google.com/maps/search/?api=1&query=MG+Road%2C+Vijayawada%2C+Andhra+Pradesh%2C+India" target="_blank" rel="noopener noreferrer">Get Directions <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="map-card" data-reveal><iframe title="Map showing MG Road, Vijayawada" src="https://maps.google.com/maps?q=MG%20Road%2C%20Vijayawada%2C%20Andhra%20Pradesh%2C%20India&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map-caption"><span class="map-pin" aria-hidden="true">✦</span><div><strong>NOIR & BEAN</strong><small>MG Road · Vijayawada</small></div></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-main"><div class="footer-brand"><a class="wordmark footer-wordmark" href="#home">NOIR <span>&</span> BEAN<small>ARTISAN CAFÉ · EST. 2018</small></a><p>Good Coffee. Slow Moments.<br>Beautiful Memories.</p></div><div class="footer-column"><h2>TAKE A LOOK</h2><a href="#story">Our Story</a><a href="#menu">The Menu</a><a href="#specials">House Favourites</a><a href="#reviews">Guest Notes</a></div><div class="footer-column"><h2>COME ON IN</h2><p>MG Road, Vijayawada<br>Andhra Pradesh, India</p><a href="mailto:hello@noirandbean.com">hello@noirandbean.com</a><a href="tel:+919876543210">+91 98765 43210</a></div><div class="footer-column footer-hours"><h2>WHEN THE DOOR IS OPEN</h2><p>Mon – Fri · 8 AM – 10 PM<br>Saturday · 9 AM – 11 PM<br>Sunday · 9 AM – 10 PM</p><div class="social-links"><a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">ig</a><a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">f</a><a href="https://www.pinterest.com/" aria-label="Pinterest" target="_blank" rel="noopener noreferrer">p</a></div></div></div>
+    <div class="shell footer-bottom"><span>© <span id="current-year">2026</span> NOIR & BEAN. MADE WITH CARE.</span><a href="#home">BACK TO THE TOP ↑</a><span>GOOD COFFEE. SLOW MOMENTS. BEAUTIFUL MEMORIES.</span></div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
